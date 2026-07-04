@@ -1,0 +1,10 @@
+/vendor/
+.env
+.env.local
+*.log
+.cache/
+tmp/
+.DS_Store
+Thumbs.db
+.vscode/
+desktop.ini
